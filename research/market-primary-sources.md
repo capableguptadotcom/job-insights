@@ -1,8 +1,15 @@
 # AI/ML job-market intelligence: primary-source baseline
 
 **Scope:** Bengaluru, Pune, and India-remote roles (focus: roughly 3–6 years of experience), plus California roles with explicit work-visa evidence
-**Observed:** baseline 2026-08-09; refreshed 2026-10-01 (America/Los_Angeles)
+**Observed:** baseline 2026-08-09; refreshed 2026-10-15 (America/Los_Angeles)
 **Source standard:** official employer career pages and employer-specific ATS tenants for job facts; U.S. government sources for immigration definitions and employer history; first-party employer pages for hiring/interview guidance. LinkedIn, Naukri, Instahyre, X, and aggregators are discovery channels, not final evidence.
+
+## Refresh log — 2026-10-15
+
+- Added two live A-tier observations: Riveron's 3–5-year hybrid Pune/Bengaluru Senior Associate – AI ML Engineer and Nunchux AI's San Francisco hybrid MLE for model integrations. Riveron requires end-to-end secure/evaluated RAG and agentic delivery (including a current AWS AI/ML or Azure AI certification); Nunchux adds model-launch, image/video inference, Python/PyTorch, API integration, and serving work. [Riveron](https://jobs.ashbyhq.com/riveron/bb55de9a-382f-475e-9578-b6308c045745?employmentType=FullTime), [Nunchux](https://jobs.ashbyhq.com/nunchux/7924452c-128d-42f2-90ef-b52123f5566b)
+- Reverified every California posting with a usable current page. Composite, zaimler, Nunchux's two roles, Capable, and Halluminate explicitly name H-1B; Reka, Mercator, Pragmatike, and Stand remain transfer-only; Apiphany remains visa-route-unspecified. The new Nunchux role states that it sponsors H-1B and other work visas, but its wording still does not prove a new cap-subject filing for a particular candidate. Five California ATS URLs (both Yutori roles, both Poesis roles, and Retell) returned an empty posting shell, so they are `stale_unconfirmed`, not closed, after this first failed observation. DOL worksite and USCIS petitioner-geography caveats remain unchanged.
+- Four India URLs (Deductive AI, Loopio, Real, and Citi) likewise had no live posting payload or returned 404 and are now `stale_unconfirmed`; no explicit closure was recorded. Weave's existing India-remote requisition is live with an updated 3–5-year ML/GenAI voice-and-speech scope. Employer-published interview evidence did not change.
+- The sample is now 62 job observations, 35 A-tier (56.5%), and 8 interview observations. The additions reinforce the existing production-delivery signal: secure RAG/agent evaluation in Pune/Bengaluru and multimodal model-integration/serving in California. This is not yet a three-snapshot skill trend, so the dashboard conclusion remains unchanged.
 
 ## Refresh log — 2026-10-01
 
