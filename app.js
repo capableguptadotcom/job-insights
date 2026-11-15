@@ -51,15 +51,15 @@ function renderStats() {
   const india = jobs.filter((job) => job.market === "India").length;
   const california = jobs.filter((job) => job.market === "California").length;
   const firstParty = jobs.filter((job) => job.sourceTier === "A").length;
-  const h1b = jobs.filter((job) => job.sponsorship === "h1b_explicit").length;
+  const h1b = jobs.filter((job) => job.roleStatus === "active_confirmed" && job.sponsorship === "h1b_explicit").length;
   const values = [
     [jobs.length, "role observations"],
     [india, `India roles · ${california} California`],
     [`${Math.round(firstParty / jobs.length * 100)}%`, "first-party evidence"],
-    [h1b, "roles explicitly naming H-1B"]
+    [h1b, "active roles explicitly naming H-1B"]
   ];
   $("#stats").innerHTML = values.map(([value, label]) => `<article class="stat"><strong>${value}</strong><span>${label}</span></article>`).join("");
-  $("#footer-count").textContent = `${jobs.length} roles · ${interviews.length} interview observations · latest refresh 2026-11-01`;
+  $("#footer-count").textContent = `${jobs.length} roles · ${interviews.length} interview observations · latest refresh 2026-11-15`;
 }
 
 function renderCapabilities() {
@@ -94,7 +94,7 @@ function renderJobs() {
 }
 
 function renderVisa() {
-  const rows = jobs.filter((job) => job.market === "California" && sponsorMeta[job.sponsorship]).sort((a, b) => b.credibilityScore - a.credibilityScore);
+  const rows = jobs.filter((job) => job.market === "California" && job.roleStatus === "active_confirmed" && sponsorMeta[job.sponsorship]).sort((a, b) => b.credibilityScore - a.credibilityScore);
   $("#visa-grid").innerHTML = rows.map((job) => {
     const [label, kind] = sponsorMeta[job.sponsorship];
     const evidence = job.sponsorshipEvidence || "No evidence excerpt recorded";

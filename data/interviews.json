@@ -94,5 +94,41 @@
     "signal": "The Machine Learning Engineer posting describes an initial application, two phone screens, and an in-person San Francisco work trial intended to give both sides a realistic sense of working together.",
     "topics": ["Application", "Phone screens", "In-person work trial", "Scientific ML", "Technical collaboration"],
     "sourceUrl": "https://jobs.ashbyhq.com/capable/06bf1e55-a317-462a-872d-472caef579ab"
+  },
+  {
+    "id": "sycamore-core-ai-process-20261115",
+    "date": "2026-11-15",
+    "market": "India",
+    "company": "Sycamore",
+    "roleFamily": "AI Engineer",
+    "evidenceType": "Employer-published interview process",
+    "confidence": "high",
+    "signal": "The Bengaluru Core AI Engineer posting lists a 30-minute introductory call, two 60-minute technical interviews on systems design and coding, and a take-home exercise to build and present a solution using the tools used on the job.",
+    "topics": [
+      "Introductory call",
+      "System design",
+      "Coding",
+      "Take-home build",
+      "Technical presentation"
+    ],
+    "sourceUrl": "https://jobs.ashbyhq.com/sycamore/faf4b14c-c3ae-46c9-a178-53b8e7900fa4"
+  },
+  {
+    "id": "firecrawl-benchmarks-process-20261115",
+    "date": "2026-11-15",
+    "market": "California",
+    "company": "Firecrawl",
+    "roleFamily": "ML Engineer",
+    "evidenceType": "Employer-published interview process",
+    "confidence": "high",
+    "signal": "The Benchmarks Research Engineer posting lists a work-sample review, introductory, technical, workflow, and founder conversations, and a paid work trial of about 40 hours to build a small benchmark. The technical discussion assesses benchmark design and defensible ground truth.",
+    "topics": [
+      "Work sample",
+      "Benchmark design",
+      "Ground truth",
+      "AI tool use",
+      "Paid work trial"
+    ],
+    "sourceUrl": "https://jobs.ashbyhq.com/firecrawl/90f88e13-7d5f-43e2-a3fc-9e16d836b71c"
   }
 ]
