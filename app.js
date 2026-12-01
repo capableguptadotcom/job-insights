@@ -29,7 +29,8 @@ const sponsorMeta = {
   h1b_transfer_only: ["H-1B transfer only", "transfer"],
   visa_unspecified: ["Visa route unclear", "maybe"],
   conditional: ["Continuing / conditional", "conditional"],
-  explicit_no: ["No sponsorship", "no"]
+  explicit_no: ["No sponsorship", "no"],
+  unknown: ["Sponsorship unknown", "maybe"]
 };
 
 let jobs = [];
@@ -59,7 +60,7 @@ function renderStats() {
     [h1b, "active roles explicitly naming H-1B"]
   ];
   $("#stats").innerHTML = values.map(([value, label]) => `<article class="stat"><strong>${value}</strong><span>${label}</span></article>`).join("");
-  $("#footer-count").textContent = `${jobs.length} roles · ${interviews.length} interview observations · latest refresh 2026-11-15`;
+  $("#footer-count").textContent = `${jobs.length} roles · ${interviews.length} interview observations · latest refresh 2026-12-01`;
 }
 
 function renderCapabilities() {

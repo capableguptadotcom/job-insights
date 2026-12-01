@@ -130,5 +130,24 @@
       "Paid work trial"
     ],
     "sourceUrl": "https://jobs.ashbyhq.com/firecrawl/90f88e13-7d5f-43e2-a3fc-9e16d836b71c"
+  },
+  {
+    "id": "sprinter-applied-ai-process-20261201",
+    "date": "2026-12-01",
+    "market": "California",
+    "company": "Sprinter Health",
+    "roleFamily": "Applied Scientist",
+    "evidenceType": "Employer-published interview process",
+    "confidence": "high",
+    "signal": "Employer describes a usual 2–3-week process: recruiter screen, hiring-manager discussion, practical modeling/evaluation/error-analysis assessment, onsite technical case and project presentation with behavioral discussion and team lunch, then references.",
+    "topics": [
+      "Practical modeling",
+      "Evaluation",
+      "Error analysis",
+      "Scientific judgment",
+      "Technical case study",
+      "Project presentation"
+    ],
+    "sourceUrl": "https://jobs.ashbyhq.com/sprinter-health/7c0cb244-0fa0-439d-b7dd-d24fc18e6d26"
   }
 ]
